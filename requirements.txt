@@ -1,0 +1,14 @@
+deepagents>=0.7.43
+langchain>=1.5.2
+langchain-core>=1.2
+langgraph>=1.2.24
+langchain-deepseek>=1.2.1
+langchain-openai>=1.7.0
+pydantic>=2.9
+
+# Notebook 运行
+jupyterlab>=4.0
+notebook>=7.0
+nbformat>=5.10
+nbconvert>=7.16
+ipykernel>=6.29

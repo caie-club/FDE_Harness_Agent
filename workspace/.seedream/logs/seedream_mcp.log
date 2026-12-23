@@ -1,0 +1,27 @@
+2026-10-13 09:37:12 | INFO     | seedream_mcp.utils.core.logs:setup_logging:301 - 日志系统初始化完成，级别: INFO
+2026-10-13 09:37:12 | INFO     | seedream_mcp.utils.core.logs:setup_logging:303 - 日志文件: D:\Python\Codex\平安产险\代码和资料\workspace\.seedream\logs\seedream_mcp.log
+2026-10-13 09:37:12 | INFO     | seedream_mcp.bootstrap:cli_main:77 - Seedream MCP 启动: seedream_mcp (version 4.2.0)
+2026-10-13 09:37:13 | INFO     | seedream_mcp.utils.core.logs:setup_logging:301 - 日志系统初始化完成，级别: INFO
+2026-10-13 09:37:13 | INFO     | seedream_mcp.utils.core.logs:setup_logging:303 - 日志文件: D:\Python\Codex\平安产险\代码和资料\workspace\.seedream\logs\seedream_mcp.log
+2026-10-13 09:37:13 | INFO     | seedream_mcp.bootstrap:cli_main:77 - Seedream MCP 启动: seedream_mcp (version 4.2.0)
+2026-10-13 09:37:14 | INFO     | seedream_mcp.tools.core.common:_prepare_generation_context:150 - 文生图开始: prompt_len=64, size=2K, stream=False, request_count=1, parallelism=1
+2026-10-13 09:37:14 | INFO     | seedream_mcp.client:text_to_image:210 - 开始文生图任务: prompt_meta=len=64, sha256=1de06fb97a10, size=2K
+2026-10-13 09:37:40 | INFO     | seedream_mcp._client_http:_log_task_outcome:880 - 文生图任务完成
+2026-10-13 09:37:40 | INFO     | seedream_mcp.utils.io.io_save:save_multiple_images:722 - 开始批量保存 1 个图片
+2026-10-13 09:37:40 | INFO     | seedream_mcp.utils.io.io_save:_perform_save:446 - 开始自动保存图片: https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/02179185543597491be90b70b1bfc3059428bd07e108b7e6e7004_0.jpeg?<query-redacted>
+2026-10-13 09:37:40 | INFO     | seedream_mcp.utils.io.io_download:download_image:887 - 开始下载图片 (尝试 1/4): https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/02179185543597491be90b70b1bfc3059428bd07e108b7e6e7004_0.jpeg?<query-redacted>
+2026-10-13 09:37:40 | INFO     | seedream_mcp.utils.io.io_download:_download_response_to_temp:757 - 图片下载成功: D:\Python\Codex\平安产险\代码和资料\workspace\.seedream\images\text_to_image\great_wall_1_20261013_093740_299_9d53d0cd.jpeg (1131791 字节, 0.13秒)
+2026-10-13 09:37:40 | INFO     | seedream_mcp.utils.io.io_save:_perform_save:497 - 图片保存成功: D:\Python\Codex\平安产险\代码和资料\workspace\.seedream\images\text_to_image\great_wall_1_20261013_093740_299_9d53d0cd.jpeg
+2026-10-13 09:37:40 | INFO     | seedream_mcp.utils.io.io_save:_run_batch_save:705 - 批量保存完成: 1/1 成功
+2026-10-13 09:37:45 | INFO     | seedream_mcp.utils.core.logs:setup_logging:301 - 日志系统初始化完成，级别: INFO
+2026-10-13 09:37:45 | INFO     | seedream_mcp.utils.core.logs:setup_logging:303 - 日志文件: D:\Python\Codex\平安产险\代码和资料\workspace\.seedream\logs\seedream_mcp.log
+2026-10-13 09:37:45 | INFO     | seedream_mcp.bootstrap:cli_main:77 - Seedream MCP 启动: seedream_mcp (version 4.2.0)
+2026-10-13 09:37:46 | INFO     | seedream_mcp.tools.core.common:_prepare_generation_context:150 - 文生图开始: prompt_len=65, size=2K, stream=False, request_count=1, parallelism=1
+2026-10-13 09:37:46 | INFO     | seedream_mcp.client:text_to_image:210 - 开始文生图任务: prompt_meta=len=65, sha256=0ba37489fcf9, size=2K
+2026-10-13 09:38:25 | INFO     | seedream_mcp._client_http:_log_task_outcome:880 - 文生图任务完成
+2026-10-13 09:38:25 | INFO     | seedream_mcp.utils.io.io_save:save_multiple_images:722 - 开始批量保存 1 个图片
+2026-10-13 09:38:25 | INFO     | seedream_mcp.utils.io.io_save:_perform_save:446 - 开始自动保存图片: https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/021791855467302ca3041a3a8c2b7f648d1ff1a7e90ae3fe337d0_0.jpeg?<query-redacted>
+2026-10-13 09:38:25 | INFO     | seedream_mcp.utils.io.io_download:download_image:887 - 开始下载图片 (尝试 1/4): https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/021791855467302ca3041a3a8c2b7f648d1ff1a7e90ae3fe337d0_0.jpeg?<query-redacted>
+2026-10-13 09:38:25 | INFO     | seedream_mcp.utils.io.io_download:_download_response_to_temp:757 - 图片下载成功: D:\Python\Codex\平安产险\代码和资料\workspace\.seedream\images\text_to_image\coding_1_20261013_093825_357_b4018e28.jpeg (326351 字节, 0.10秒)
+2026-10-13 09:38:25 | INFO     | seedream_mcp.utils.io.io_save:_perform_save:497 - 图片保存成功: D:\Python\Codex\平安产险\代码和资料\workspace\.seedream\images\text_to_image\coding_1_20261013_093825_357_b4018e28.jpeg
+2026-10-13 09:38:25 | INFO     | seedream_mcp.utils.io.io_save:_run_batch_save:705 - 批量保存完成: 1/1 成功
