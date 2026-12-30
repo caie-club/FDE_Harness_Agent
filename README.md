@@ -36,7 +36,7 @@
 
 ### 第一节 AI和Agent基础知识
 
-- [0-1_AI基础知识](./0_AI和Agent基础知识/AI基础知识.md)
+- [0-1_AI基础知识](./0_AI和Agent基础知识/AI基础知识.md) — 人工智能概述、提示词构成要素、常用的提示词模板、长篇报告撰写与PPT制作、图像创作
 - [0-2_Agent基础知识](./0_AI和Agent基础知识/Agent基础理论篇.md) — Agent 定义与三阶段演进、系统构成与两种编排、LLM 原理、提示词三种形态、知识库与 RAG、Skill 与 MCP、ReAct 与 Workflow、产品谱系
 - [0-3_Agent基础-WorkBuddy的使用.md](./0_AI和Agent基础知识/Agent基础-WorkBuddy的使用.md) — 安装与工作空间配置、权限与沙箱、运行模式（Worker / Ask）、模型与自定义接入、分组与项目、技能 / 连接器 / MCP、记忆、定时任务与看板
 
