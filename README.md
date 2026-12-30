@@ -38,7 +38,7 @@
 
 - [0-1_AI基础知识](./0_AI和Agent基础知识/AI基础知识.md)
 - [0-2_Agent基础知识](./0_AI和Agent基础知识/Agent基础理论篇.md)
-- [0-3_Agent基础知识](./0_AI和Agent基础知识/Agent基础-WorkBuddy的使用.md)
+- [0-3_Agent基础-WorkBuddy的使用.md](./0_AI和Agent基础知识/Agent基础-WorkBuddy的使用.md)
 
 ### 第二节 Deep Agents 基础
 
